@@ -48,9 +48,9 @@ data:
   fallback: kube-system/kubernetes-dashboard
 ```
 
-If no entries are present, the dashboard will grant basic dashboard access by setting the default dashboard service account `kube-system/kubernetes-dashboard` as the fallback value.
+You might need to define appropriate roles and service accounts for relevant resources to your cluster. If no entries are present, the dashboard will grant basic dashboard access by setting the default dashboard service account `kube-system/kubernetes-dashboard` as the fallback value.
 
-# Deploy the proxy
+## Deploy the proxy
 
 Create proxy cluster resources with:
 
@@ -58,7 +58,7 @@ Create proxy cluster resources with:
 kubectl apply -f https://github.com/mdschweda/kubernetes-dashboard-auth/blob/master/deploy/deployment.yaml
 ```
 
-# Expose the proxy
+## Expose the proxy
 
 Based on your requirements you could make the proxy available to the outside world via a [LoadBalancer](https://kubernetes.io/docs/concepts/services-networking/) or [Ingress](https://kubernetes.io/docs/concepts/services-networking/ingress/) resource. The folling example illustrates an configuration of [ingress-nginx](https://github.com/kubernetes/ingress-nginx):
 
