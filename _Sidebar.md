@@ -1,6 +1,9 @@
 * [About](https://github.com/mdschweda/kubernetes-dashboard-auth/wiki)
 * [Installation](https://github.com/mdschweda/kubernetes-dashboard-auth/wiki/Installation)
   * [Authorization](https://github.com/mdschweda/kubernetes-dashboard-auth/wiki/Installation#authorization)
+  * [Deployment](https://github.com/mdschweda/kubernetes-dashboard-auth/wiki/Installation#deploying-the-proxy)
+  * [Exposing the proxy](https://github.com/mdschweda/kubernetes-dashboard-auth/wiki/Installation#exposing-the-proxy)
+
 * [Options](https://github.com/mdschweda/kubernetes-dashboard-auth/wiki/Options)
   * [General](https://github.com/mdschweda/kubernetes-dashboard-auth/wiki/Options#general-options)
   * [LDAP](https://github.com/mdschweda/kubernetes-dashboard-auth/wiki/Options#ldap-specific-options)
