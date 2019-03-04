@@ -48,7 +48,7 @@ data:
   fallback: kube-system/kubernetes-dashboard
 ```
 
-You might need to define appropriate roles and service accounts for relevant resources to your cluster. If no entries are present, the dashboard will grant basic dashboard access by setting the default dashboard service account `kube-system/kubernetes-dashboard` as the fallback value.
+You might need to define appropriate roles and service accounts for relevant resources in your cluster. If no entries are present, the dashboard will grant basic dashboard access by setting the default dashboard service account `kube-system/kubernetes-dashboard` as the fallback value.
 
 ## Deploy the proxy
 
