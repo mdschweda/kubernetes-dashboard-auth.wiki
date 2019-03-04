@@ -53,4 +53,4 @@ See [Set up Azure AD](AzureAd) for detailed instructions.
 
 ## Access control list
 
-The access control list is defined separately inside [acl.yaml](https://github.com/mdschweda/kubernetes-dashboard-auth/blob/master/deploy/acl.yaml). See the [installation guide](Installation#defining-access-levels) for details.
+The access control list for authorization of users is defined separately inside [acl.yaml](https://github.com/mdschweda/kubernetes-dashboard-auth/blob/master/deploy/acl.yaml). See the [installation guide](Installation#defining-access-levels) for details.
