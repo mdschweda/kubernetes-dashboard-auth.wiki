@@ -20,9 +20,9 @@ kubectl apply -f config.yaml
 
 See the [options page](Options) for details.
 
-## Defining access levels
+## Authorization
 
-Adjust the [access control list](https://github.com/mdschweda/kubernetes-dashboard-auth/blob/master/deploy/acl.yaml) to grant individual access permissions on a user, group or general level and apply it with:
+Adjust the [access control list](https://github.com/mdschweda/kubernetes-dashboard-auth/blob/master/deploy/acl.yaml) to grant individual access levels on a user, group or general level and apply it with:
 
 ```bash
 kubectl apply -f acl.yaml
