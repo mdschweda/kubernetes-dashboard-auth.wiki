@@ -4,7 +4,7 @@ The [Kubernetes dashboard](https://github.com/kubernetes/dashboard) is a <q>gene
 * GitHub
 * LDAP
 
-# How it works
+## How it works
 
 Kubernetes defines a few numbers of objects to enforce authentication and authorization for cluster resources:
 
