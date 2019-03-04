@@ -12,7 +12,7 @@ Kubernetes defines a few numbers of objects to enforce authentication and author
 * **(Cluster-)Role**: A set of permissions to a single Kubenetes namespace or the entire cluster.
 * **(Cluster-)RoleBinding**: Assigns (Cluster-)Roles to users.
 
-Refer to the [official documentation](https://kubernetes.io/docs/reference/access-authn-authz/controlling-access/) for more details.
+Refer to the [official documentation](https://raw.githubusercontent.com/wiki/mdschweda/kubernetes-dashboard-auth/assets/schematic.png) for more details.
 
 Please note:
 
