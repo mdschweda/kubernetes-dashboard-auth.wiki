@@ -20,7 +20,7 @@ Please note:
 
 For every service account, Kubenertes generates a secret with an access token. You can access the Kubernetes dashboard by providing this access token and impersonating the associated service account. This authentication proxy offers a layer of indirection by mapping interactive users to service accounts:
 
-![](../assets/schematic.png)
+![](https://raw.githubusercontent.com/wiki/mdschweda/kubernetes-dashboard-auth/assets/schematic.png)
 
 1. A user tries to access the dashboard.
 2. The authentication proxy checks for a valid session.
