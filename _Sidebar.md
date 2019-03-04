@@ -1,0 +1,8 @@
+* [About](About)
+* [Installation](Installation)
+  * [Authorization](Installation#authorization)
+* [Options](Options)
+  * [General](Options#general-options)
+  * [LDAP](Options#ldap-specific-options)
+  * [GitHub](Options#github-specific-options)
+  * [Azure AD](Options#azure-ad-specific-options)
