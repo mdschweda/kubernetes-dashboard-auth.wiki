@@ -55,7 +55,7 @@ You might need to define appropriate roles and service accounts for relevant res
 Create proxy cluster resources with:
 
 ```bash
-kubectl apply -f https://github.com/mdschweda/kubernetes-dashboard-auth/blob/master/deploy/deployment.yaml
+kubectl apply -f https://raw.githubusercontent.com/mdschweda/kubernetes-dashboard-auth/master/deploy/deployment.yaml
 ```
 
 ## Exposing the proxy
